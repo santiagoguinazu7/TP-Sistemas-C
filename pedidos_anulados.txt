@@ -1,0 +1,10 @@
+Id del pedido:PROG0100
+Vendedor:2
+Forma de pago:Q
+Total:5600.00
+Consumio en local:0
+Entregado:0
+Descripciones del pedido:
+Un vaso de gaseosa de 350 ml o botella descartable
+
+--------------------------------

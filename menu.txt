@@ -1,0 +1,59 @@
+0
+Un valde de papas fritas
+5 
+100
+0
+---
+1
+Nuggets x 6
+20
+10
+0
+---
+2
+Una amburguesa simple con queso, papas fritas y un vaso de gaseosa. Tamaño pequeño
+100
+15
+0
+---
+3
+Una amburguesa doble con cheddar, papas fritas y un vaso de gaseosa. Tamaño XL
+15
+28
+0
+---
+4
+Dos amburguesas doble queso, lechuga, tomate, 2 papas fritas. Tamaño regular
+50
+50
+0
+---
+5
+Un vaso de gaseosa de 350 ml o botella descartable
+100
+12
+1
+---
+6
+Una cajita feliz con juguete y postre
+30
+25
+1
+---
+7
+Una hamburguesa mounstruo, triple carne, cheddar, tocino y balde de papas. Una Gaseosa tamaño XL
+10
+45
+1
+---
+8
+Una hamburguesa veggi, papas fritas y vaso de gaseosa. Tamaño regular
+5
+42
+1
+---
+9
+Una hamburguesa con cebolla y vaso de gaseosa. Tamaño regular
+10
+20
+0
